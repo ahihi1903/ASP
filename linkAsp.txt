@@ -1,0 +1,13 @@
+https://note.ms/ModelsCTK
+https://note.ms/ControllersCTK
+https://note.ms/Indexcshtml
+https://note.ms/GetHangSXcshtml
+https://note.ms/Editcshtml
+https://note.ms/Detailscshtml
+https://note.ms/Deletecshtml
+https://note.ms/Createcshtml
+
+-Sắp xếp sp thoe giá, tên,...
+sắp xếp, phân trang:
+https://note.ms/ControllersIndexSxPt
+https://note.ms/IndexcshtmlSxPt
